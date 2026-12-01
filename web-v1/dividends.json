@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:44:20.834985-03:00",
+  "updatedAt": "2026-12-01T16:44:12.926219-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -83,6 +83,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-11-30",
+      "paymentDate": "2028-01-03",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
       "ticker": "CMIG4",
       "className": "Ações",
       "type": "JSCP",
@@ -116,12 +127,89 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-10-29",
+      "paymentDate": "2027-12-01",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-09-30",
+      "paymentDate": "2027-11-01",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
       "ticker": "FIQE3",
       "className": "Ações",
       "type": "Dividendos",
       "exDate": "2025-12-29",
       "paymentDate": "2027-10-16",
       "amount": 0.09204072,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-08-31",
+      "paymentDate": "2027-10-01",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-07-30",
+      "paymentDate": "2027-09-01",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2026-07-30",
+      "paymentDate": "2027-09-01",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-06-30",
+      "paymentDate": "2027-08-02",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-05-31",
+      "paymentDate": "2027-07-01",
+      "amount": 0.018182,
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
@@ -160,6 +248,28 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-04-30",
+      "paymentDate": "2027-06-01",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-03-31",
+      "paymentDate": "2027-05-03",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
       "ticker": "BBDC3",
       "className": "Ações",
       "type": "JSCP",
@@ -177,6 +287,17 @@
       "exDate": "2026-10-13",
       "paymentDate": "2027-04-30",
       "amount": 0.32385872,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-02-26",
+      "paymentDate": "2027-04-01",
+      "amount": 0.018182,
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
@@ -204,12 +325,34 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2027-01-29",
+      "paymentDate": "2027-03-01",
+      "amount": 0.018182,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
       "ticker": "PETR4",
       "className": "Ações",
       "type": "Provento",
       "exDate": "2026-12-21",
       "paymentDate": "2027-02-22",
       "amount": 0.593663,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "ITUB4",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2026-12-30",
+      "paymentDate": "2027-02-01",
+      "amount": 0.018182,
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
@@ -446,6 +589,28 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "TRXF11",
+      "className": "Fundos Imobiliários",
+      "type": "Dividendos",
+      "exDate": "2026-11-30",
+      "paymentDate": "2026-12-14",
+      "amount": 0.93,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "HGCR11",
+      "className": "Fundos Imobiliários",
+      "type": "Dividendos",
+      "exDate": "2026-11-30",
+      "paymentDate": "2026-12-14",
+      "amount": 1.0,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
       "ticker": "GOOGL",
       "className": "Stocks",
       "type": "Cash",
@@ -479,6 +644,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "LVBI11",
+      "className": "Fundos Imobiliários",
+      "type": "Dividendos",
+      "exDate": "2026-11-30",
+      "paymentDate": "2026-12-07",
+      "amount": 1.0,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
       "ticker": "ISAE4",
       "className": "Ações",
       "type": "JSCP",
@@ -507,6 +683,17 @@
       "exDate": "2026-10-08",
       "paymentDate": "2026-12-07",
       "amount": 0.188959,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "GARE11",
+      "className": "Fundos Imobiliários",
+      "type": "Dividendos",
+      "exDate": "2026-11-30",
+      "paymentDate": "2026-12-07",
+      "amount": 0.083,
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
