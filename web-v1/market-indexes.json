@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T15:24:46.966954-03:00",
+  "updatedAt": "2026-12-03T19:14:57.178004-03:00",
   "source": "Banco Central do Brasil",
   "indexes": {
     "CDI": {
       "annualPct": 13.649989315282562,
       "dailyPct": 0.050788,
-      "date": "01/12/2026",
+      "date": "02/12/2026",
       "series": 12
     },
     "SELIC": {
       "annualPct": 13.649989315282562,
       "dailyPct": 0.050788,
-      "date": "01/12/2026",
+      "date": "03/12/2026",
       "series": 11,
       "dailyRates": [
         {
@@ -581,6 +581,14 @@
         {
           "date": "2026-12-01",
           "value": 0.050788
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.050788
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.050788
         }
       ]
     },
@@ -592,53 +600,53 @@
     },
     "FED_FUNDS": {
       "annualPct": 3.89,
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "series": "DFF",
       "source": "Federal Reserve Bank of St. Louis"
     },
     "YIELD_CURVE_BR": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "source": "Tesouro Transparente",
       "nominal": [
         {
           "label": "Tesouro Prefixado 2027",
           "maturity": "2027-01-01",
-          "annualPct": 13.54
+          "annualPct": 13.53
         },
         {
           "label": "Tesouro Prefixado 2028",
           "maturity": "2028-01-01",
-          "annualPct": 13.46
+          "annualPct": 13.52
         },
         {
           "label": "Tesouro Prefixado com Juros Semestrais 2029",
           "maturity": "2029-01-01",
-          "annualPct": 13.49
+          "annualPct": 13.53
         },
         {
-          "label": "Tesouro Prefixado com Juros Semestrais 2031",
+          "label": "Tesouro Prefixado 2031",
           "maturity": "2031-01-01",
-          "annualPct": 13.95
+          "annualPct": 13.99
         },
         {
           "label": "Tesouro Prefixado 2032",
           "maturity": "2032-01-01",
-          "annualPct": 14.1
+          "annualPct": 14.12
         },
         {
           "label": "Tesouro Prefixado com Juros Semestrais 2033",
           "maturity": "2033-01-01",
-          "annualPct": 14.17
+          "annualPct": 14.19
         },
         {
           "label": "Tesouro Prefixado com Juros Semestrais 2035",
           "maturity": "2035-01-01",
-          "annualPct": 14.25
+          "annualPct": 14.27
         },
         {
           "label": "Tesouro Prefixado com Juros Semestrais 2037",
           "maturity": "2037-01-01",
-          "annualPct": 14.23
+          "annualPct": 14.24
         }
       ],
       "real": [
@@ -650,47 +658,47 @@
         {
           "label": "Tesouro IPCA+ com Juros Semestrais 2030",
           "maturity": "2030-08-15",
-          "annualPct": 7.36
+          "annualPct": 7.33
         },
         {
           "label": "Tesouro IPCA+ com Juros Semestrais 2032",
           "maturity": "2032-08-15",
-          "annualPct": 7.47
+          "annualPct": 7.4
         },
         {
           "label": "Tesouro IPCA+ com Juros Semestrais 2035",
           "maturity": "2035-05-15",
-          "annualPct": 7.44
+          "annualPct": 7.38
         },
         {
           "label": "Tesouro IPCA+ com Juros Semestrais 2037",
           "maturity": "2037-05-15",
-          "annualPct": 7.36
+          "annualPct": 7.27
         },
         {
-          "label": "Tesouro IPCA+ 2040",
+          "label": "Tesouro IPCA+ com Juros Semestrais 2040",
           "maturity": "2040-08-15",
-          "annualPct": 7.21
+          "annualPct": 7.18
         },
         {
-          "label": "Tesouro IPCA+ com Juros Semestrais 2045",
+          "label": "Tesouro IPCA+ 2045",
           "maturity": "2045-05-15",
-          "annualPct": 7.25
+          "annualPct": 7.09
         },
         {
           "label": "Tesouro IPCA+ 2050",
           "maturity": "2050-08-15",
-          "annualPct": 7.23
+          "annualPct": 7.1
         },
         {
           "label": "Tesouro IPCA+ com Juros Semestrais 2055",
           "maturity": "2055-05-15",
-          "annualPct": 7.24
+          "annualPct": 7.12
         },
         {
           "label": "Tesouro IPCA+ com Juros Semestrais 2060",
           "maturity": "2060-08-15",
-          "annualPct": 7.25
+          "annualPct": 7.15
         }
       ]
     }
