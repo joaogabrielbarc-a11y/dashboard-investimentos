@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:44:12.926219-03:00",
+  "updatedAt": "2026-12-02T21:52:57.073967-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -644,6 +644,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "GGRC11",
+      "className": "Fundos Imobiliários",
+      "type": "Dividendos",
+      "exDate": "2026-12-01",
+      "paymentDate": "2026-12-08",
+      "amount": 0.1,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
       "ticker": "LVBI11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -697,6 +708,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "KO",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-12-01",
+      "paymentDate": "2026-12-01",
+      "amount": 0.53,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITUB4",
