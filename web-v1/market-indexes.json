@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T08:38:33.801604-03:00",
+  "updatedAt": "2026-12-05T01:38:59.987226-03:00",
   "source": "Banco Central do Brasil",
   "indexes": {
     "CDI": {
       "annualPct": 13.649989315282562,
       "dailyPct": 0.050788,
-      "date": "02/12/2026",
+      "date": "03/12/2026",
       "series": 12
     },
     "SELIC": {
       "annualPct": 13.649989315282562,
       "dailyPct": 0.050788,
-      "date": "03/12/2026",
+      "date": "04/12/2026",
       "series": 11,
       "dailyRates": [
         {
@@ -589,6 +589,10 @@
         {
           "date": "2026-12-03",
           "value": 0.050788
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.050788
         }
       ]
     },
@@ -600,7 +604,7 @@
     },
     "FED_FUNDS": {
       "annualPct": 3.89,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "series": "DFF",
       "source": "Federal Reserve Bank of St. Louis"
     },
