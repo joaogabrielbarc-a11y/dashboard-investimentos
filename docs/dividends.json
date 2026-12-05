@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:27:58.053840-03:00",
+  "updatedAt": "2026-12-05T08:01:35.861188-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -501,6 +501,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "CPFE3",
+      "className": "Ações",
+      "type": "Dividendos",
+      "exDate": "2026-04-29",
+      "paymentDate": "2026-12-30",
+      "amount": 0.109072,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
       "ticker": "CMIG4",
       "className": "Ações",
       "type": "Dividendos",
@@ -650,6 +661,17 @@
       "exDate": "2026-04-29",
       "paymentDate": "2026-12-10",
       "amount": 0.216965,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "CPFE3",
+      "className": "Ações",
+      "type": "Dividendos",
+      "exDate": "2026-04-29",
+      "paymentDate": "2026-12-10",
+      "amount": 0.194401,
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
