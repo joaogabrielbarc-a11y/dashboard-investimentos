@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:40:44.560194-03:00",
+  "updatedAt": "2026-12-06T01:13:14.147904-03:00",
   "status": "ok",
   "representativeTicker": "BOVA11",
   "checks": {
@@ -12,11 +12,11 @@
     "finiteBeta": true
   },
   "metrics": {
-    "observations": 1245,
-    "volatility": 0.19505355824978204,
-    "sharpe": -0.01494297016285192,
-    "sortino": -0.02059182340021901,
-    "beta": 1.0253094298444823
+    "observations": 1246,
+    "volatility": 0.19498967725589758,
+    "sharpe": -0.01992672011307944,
+    "sortino": -0.027458030922013942,
+    "beta": 1.0253479740402924
   },
   "coverage": {
     "assets": 112,
