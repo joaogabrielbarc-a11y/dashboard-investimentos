@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:13:14.147904-03:00",
+  "updatedAt": "2026-12-07T01:29:07.392214-03:00",
   "status": "ok",
   "representativeTicker": "BOVA11",
   "checks": {
@@ -14,8 +14,8 @@
   "metrics": {
     "observations": 1246,
     "volatility": 0.19498967725589758,
-    "sharpe": -0.01992672011307944,
-    "sortino": -0.027458030922013942,
+    "sharpe": -0.0196230587000398,
+    "sortino": -0.02703985269060643,
     "beta": 1.0253479740402924
   },
   "coverage": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T01:11:49.347332-03:00",
+  "updatedAt": "2026-12-07T01:27:23.253050-03:00",
   "provider": {
     "primary": "Configurável por classe (fontes oficiais / brapi / UP2DATA)",
     "fallback": "Yahoo Finance em hosts redundantes",
@@ -525,7 +525,7 @@
       "symbol": "BTC-USD",
       "category": "Criptoativos",
       "status": "fresh",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "source": "Yahoo Finance",
       "error": null
     }
