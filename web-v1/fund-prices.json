@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T04:52:35.465252-03:00",
+  "updatedAt": "2026-12-10T08:29:15.001351-03:00",
   "source": "CVM Informe Diário",
   "tracked": [
     "04609220000178",
@@ -63,24 +63,24 @@
   ],
   "funds": {
     "04609220000178": {
-      "priceNative": 10.19753818,
-      "priceBRL": 10.19753818,
+      "priceNative": 10.20298795,
+      "priceBRL": 10.20298795,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "14097800000187": {
-      "priceNative": 0.8288491425,
-      "priceBRL": 0.8288491425,
+      "priceNative": 0.8283133706,
+      "priceBRL": 0.8283133706,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "14437359000135": {
-      "priceNative": 39.24932951,
-      "priceBRL": 39.24932951,
+      "priceNative": 39.26970702,
+      "priceBRL": 39.26970702,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "21024134000112": {
@@ -91,213 +91,213 @@
       "source": "CVM Informe Diário"
     },
     "26360089000190": {
-      "priceNative": 2.29304562,
-      "priceBRL": 2.29304562,
+      "priceNative": 2.29428417,
+      "priceBRL": 2.29428417,
       "currency": "BRL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "26405893000149": {
-      "priceNative": 277.64478311,
-      "priceBRL": 277.64478311,
+      "priceNative": 277.91553974,
+      "priceBRL": 277.91553974,
       "currency": "BRL",
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "26559284000144": {
-      "priceNative": 2.39256227,
-      "priceBRL": 2.39256227,
+      "priceNative": 2.39377076,
+      "priceBRL": 2.39377076,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "32892326000167": {
-      "priceNative": 1.97896986,
-      "priceBRL": 1.97896986,
+      "priceNative": 1.97998358,
+      "priceBRL": 1.97998358,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "33784263000198": {
-      "priceNative": 1.94941169,
-      "priceBRL": 1.94941169,
+      "priceNative": 1.9504107,
+      "priceBRL": 1.9504107,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "34839865000168": {
-      "priceNative": 1.537435999256,
-      "priceBRL": 1.537435999256,
+      "priceNative": 0.0,
+      "priceBRL": 0.0,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "35420532000162": {
-      "priceNative": 1.91768202,
-      "priceBRL": 1.91768202,
+      "priceNative": 1.91866453,
+      "priceBRL": 1.91866453,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "35551330000150": {
-      "priceNative": 1.85192703,
-      "priceBRL": 1.85192703,
+      "priceNative": 1.8528701,
+      "priceBRL": 1.8528701,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "38597349000125": {
-      "priceNative": 1.90411251,
-      "priceBRL": 1.90411251,
+      "priceNative": 1.90508091,
+      "priceBRL": 1.90508091,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "39973967000195": {
-      "priceNative": 1.89533917,
-      "priceBRL": 1.89533917,
+      "priceNative": 1.89629786,
+      "priceBRL": 1.89629786,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "44076221000119": {
-      "priceNative": 1.12254367,
-      "priceBRL": 1.12254367,
+      "priceNative": 1.12234189,
+      "priceBRL": 1.12234189,
       "currency": "BRL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "45278833000157": {
-      "priceNative": 1.6873429,
-      "priceBRL": 1.6873429,
+      "priceNative": 1.68820616,
+      "priceBRL": 1.68820616,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "46965426000180": {
-      "priceNative": 1.68753562,
-      "priceBRL": 1.68753562,
+      "priceNative": 1.68839336,
+      "priceBRL": 1.68839336,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "47047294000170": {
-      "priceNative": 1.66924725,
-      "priceBRL": 1.66924725,
+      "priceNative": 1.67009727,
+      "priceBRL": 1.67009727,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "47716590000117": {
-      "priceNative": 1.53516143,
-      "priceBRL": 1.53516143,
+      "priceNative": 1.53594278,
+      "priceBRL": 1.53594278,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "50628101000180": {
-      "priceNative": 1.50133891,
-      "priceBRL": 1.50133891,
+      "priceNative": 1.50288454,
+      "priceBRL": 1.50288454,
       "currency": "BRL",
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "50730281000106": {
-      "priceNative": 7637.6230825,
-      "priceBRL": 7637.6230825,
+      "priceNative": 7641.48777231,
+      "priceBRL": 7641.48777231,
       "currency": "BRL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "50911242000105": {
-      "priceNative": 149.68204586,
-      "priceBRL": 149.68204586,
+      "priceNative": 149.76025481,
+      "priceBRL": 149.76025481,
       "currency": "BRL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "54974348000109": {
-      "priceNative": 11794.72415906,
-      "priceBRL": 11794.72415906,
+      "priceNative": 11803.71028713,
+      "priceBRL": 11803.71028713,
       "currency": "BRL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "55177071000156": {
-      "priceNative": 1.32415318,
-      "priceBRL": 1.32415318,
+      "priceNative": 1.32482628,
+      "priceBRL": 1.32482628,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "55218837000101": {
-      "priceNative": 629.70860173,
-      "priceBRL": 629.70860173,
+      "priceNative": 630.12409684,
+      "priceBRL": 630.12409684,
       "currency": "BRL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "55342176000113": {
-      "priceNative": 1.35959157,
-      "priceBRL": 1.35959157,
-      "currency": "BRL",
-      "date": "2026-12-07",
-      "source": "CVM Informe Diário"
-    },
-    "55577828000107": {
-      "priceNative": 1.34982865,
-      "priceBRL": 1.34982865,
-      "currency": "BRL",
-      "date": "2026-12-07",
-      "source": "CVM Informe Diário"
-    },
-    "56916550000100": {
-      "priceNative": 1317.13014149,
-      "priceBRL": 1317.13014149,
+      "priceNative": 1.36028082,
+      "priceBRL": 1.36028082,
       "currency": "BRL",
       "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
-    "57341740000109": {
-      "priceNative": 1.3078593,
-      "priceBRL": 1.3078593,
+    "55577828000107": {
+      "priceNative": 1.35050242,
+      "priceBRL": 1.35050242,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
+      "source": "CVM Informe Diário"
+    },
+    "56916550000100": {
+      "priceNative": 1317.78218108,
+      "priceBRL": 1317.78218108,
+      "currency": "BRL",
+      "date": "2026-12-09",
+      "source": "CVM Informe Diário"
+    },
+    "57341740000109": {
+      "priceNative": 1.30852486,
+      "priceBRL": 1.30852486,
+      "currency": "BRL",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "57357581000130": {
-      "priceNative": 1.1373584,
-      "priceBRL": 1.1373584,
+      "priceNative": 1.13794236,
+      "priceBRL": 1.13794236,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "57913754000150": {
-      "priceNative": 1.24967785,
-      "priceBRL": 1.24967785,
+      "priceNative": 1.25030884,
+      "priceBRL": 1.25030884,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "57976525000184": {
-      "priceNative": 1.2941658,
-      "priceBRL": 1.2941658,
+      "priceNative": 1.29481801,
+      "priceBRL": 1.29481801,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "57992560000197": {
-      "priceNative": 1.26903889,
-      "priceBRL": 1.26903889,
+      "priceNative": 1.26971047,
+      "priceBRL": 1.26971047,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "58459343000107": {
-      "priceNative": 1.31659855,
-      "priceBRL": 1.31659855,
+      "priceNative": 1.31735831,
+      "priceBRL": 1.31735831,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "58570048000115": {
@@ -315,115 +315,115 @@
       "source": "CVM Informe Diário"
     },
     "59218871000129": {
-      "priceNative": 1.27751684,
-      "priceBRL": 1.27751684,
+      "priceNative": 1.27817901,
+      "priceBRL": 1.27817901,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "59337094000131": {
-      "priceNative": 1.29795302,
-      "priceBRL": 1.29795302,
+      "priceNative": 1.29872757,
+      "priceBRL": 1.29872757,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "59550812000153": {
-      "priceNative": 1.26230956,
-      "priceBRL": 1.26230956,
+      "priceNative": 1.26294804,
+      "priceBRL": 1.26294804,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "60372788000199": {
-      "priceNative": 1.22190786,
-      "priceBRL": 1.22190786,
+      "priceNative": 1.22252205,
+      "priceBRL": 1.22252205,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "60819442000196": {
-      "priceNative": 1.22951247,
-      "priceBRL": 1.22951247,
+      "priceNative": 1.23014467,
+      "priceBRL": 1.23014467,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "61297226000190": {
-      "priceNative": 1.15359359,
-      "priceBRL": 1.15359359,
+      "priceNative": 1.15417452,
+      "priceBRL": 1.15417452,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "61839257000126": {
       "priceNative": -93.25229606,
       "priceBRL": -93.25229606,
       "currency": "BRL",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "63422775000175": {
-      "priceNative": 1217.96432973,
-      "priceBRL": 1217.96432973,
+      "priceNative": 1208.54790361,
+      "priceBRL": 1208.54790361,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "64123696000126": {
-      "priceNative": 1109.92766685,
-      "priceBRL": 1109.92766685,
+      "priceNative": 1111.11135461,
+      "priceBRL": 1111.11135461,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "64127321000134": {
-      "priceNative": 1.13111742,
-      "priceBRL": 1.13111742,
+      "priceNative": 1.13168872,
+      "priceBRL": 1.13168872,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "64226683000182": {
-      "priceNative": 1.09579125,
-      "priceBRL": 1.09579125,
+      "priceNative": 1.09633511,
+      "priceBRL": 1.09633511,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "64289387000120": {
-      "priceNative": 1085.34060818,
-      "priceBRL": 1085.34060818,
+      "priceNative": 1086.98101975,
+      "priceBRL": 1086.98101975,
       "currency": "BRL",
-      "date": "2026-12-04",
+      "date": "2026-12-09",
       "source": "CVM Informe Diário"
     },
     "67797113000130": {
-      "priceNative": 1.04256644,
-      "priceBRL": 1.04256644,
+      "priceNative": 1.0430944,
+      "priceBRL": 1.0430944,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "68239245000100": {
-      "priceNative": 1.04259585,
-      "priceBRL": 1.04259585,
+      "priceNative": 1.04363458,
+      "priceBRL": 1.04363458,
       "currency": "BRL",
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "68239329000143": {
-      "priceNative": 1.04311406,
-      "priceBRL": 1.04311406,
+      "priceNative": 1.04416311,
+      "priceBRL": 1.04416311,
       "currency": "BRL",
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     },
     "68448012000117": {
-      "priceNative": 1.03952521,
-      "priceBRL": 1.03952521,
+      "priceNative": 1.04004864,
+      "priceBRL": 1.04004864,
       "currency": "BRL",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "CVM Informe Diário"
     }
   }
