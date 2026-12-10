@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:16:18.347459-03:00",
+  "updatedAt": "2026-12-10T14:07:30.028906-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -796,6 +796,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "TFLO",
+      "className": "ETFs Internacionais",
+      "type": "Dividendos",
+      "exDate": "2026-12-01",
+      "paymentDate": "2026-12-01",
+      "amount": 0.167,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "KO",
