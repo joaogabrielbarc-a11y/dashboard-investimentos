@@ -1,401 +1,401 @@
 {
-  "updatedAt": "2026-12-10T08:27:35.690356-03:00",
-  "fxUsdBrl": 5.6842,
+  "updatedAt": "2026-12-11T09:13:49.573628-03:00",
+  "fxUsdBrl": 5.7515,
   "prices": {
     "CPFE3": {
-      "priceNative": 42.14,
-      "priceBRL": 42.14,
+      "priceNative": 41.31,
+      "priceBRL": 41.31,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "BBSE3": {
-      "priceNative": 35.48,
-      "priceBRL": 35.48,
+      "priceNative": 35.16,
+      "priceBRL": 35.16,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "BBAS3": {
-      "priceNative": 15.84,
-      "priceBRL": 15.84,
+      "priceNative": 15.62,
+      "priceBRL": 15.62,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "PETR4": {
-      "priceNative": 41.18,
-      "priceBRL": 41.18,
+      "priceNative": 41.42,
+      "priceBRL": 41.42,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "SAPR4": {
-      "priceNative": 6.5,
-      "priceBRL": 6.5,
+      "priceNative": 6.41,
+      "priceBRL": 6.41,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ISAE4": {
-      "priceNative": 26.15,
-      "priceBRL": 26.15,
+      "priceNative": 25.77,
+      "priceBRL": 25.77,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "VALE3": {
-      "priceNative": 58.23,
-      "priceBRL": 58.23,
+      "priceNative": 57.33,
+      "priceBRL": 57.33,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ITSA4": {
-      "priceNative": 12.9,
-      "priceBRL": 12.9,
+      "priceNative": 12.73,
+      "priceBRL": 12.73,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "WIZC3": {
-      "priceNative": 6.61,
-      "priceBRL": 6.61,
+      "priceNative": 6.43,
+      "priceBRL": 6.43,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "TAEE11": {
-      "priceNative": 38.73,
-      "priceBRL": 38.73,
+      "priceNative": 38.5,
+      "priceBRL": 38.5,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "CMIG4": {
-      "priceNative": 11.16,
-      "priceBRL": 11.16,
+      "priceNative": 10.89,
+      "priceBRL": 10.89,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ITUB4": {
-      "priceNative": 38.87,
-      "priceBRL": 38.87,
+      "priceNative": 38.58,
+      "priceBRL": 38.58,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "BBDC3": {
-      "priceNative": 12.85,
-      "priceBRL": 12.85,
+      "priceNative": 12.6,
+      "priceBRL": 12.6,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "FIQE3": {
-      "priceNative": 6.99,
-      "priceBRL": 6.99,
+      "priceNative": 7.0,
+      "priceBRL": 7.0,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "BRBI11": {
-      "priceNative": 9.58,
-      "priceBRL": 9.58,
+      "priceNative": 9.37,
+      "priceBRL": 9.37,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "GGRC11": {
-      "priceNative": 8.03,
-      "priceBRL": 8.03,
+      "priceNative": 8.04,
+      "priceBRL": 8.04,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "XPML11": {
-      "priceNative": 87.56,
-      "priceBRL": 87.56,
+      "priceNative": 86.5,
+      "priceBRL": 86.5,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "GARE11": {
-      "priceNative": 7.93,
-      "priceBRL": 7.93,
+      "priceNative": 7.83,
+      "priceBRL": 7.83,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "HGCR11": {
-      "priceNative": 86.05,
-      "priceBRL": 86.05,
+      "priceNative": 85.59,
+      "priceBRL": 85.59,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "LVBI11": {
-      "priceNative": 98.43,
-      "priceBRL": 98.43,
+      "priceNative": 99.77,
+      "priceBRL": 99.77,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "TRXF11": {
-      "priceNative": 51.14,
-      "priceBRL": 51.14,
+      "priceNative": 50.0,
+      "priceBRL": 50.0,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "VOO": {
-      "priceNative": 666.08,
-      "priceBRL": 3786.131936,
-      "currency": "USD",
-      "date": "2026-12-09",
-      "source": "Yahoo Finance"
-    },
-    "AVUV": {
-      "priceNative": 117.11,
-      "priceBRL": 665.676662,
-      "currency": "USD",
-      "date": "2026-12-09",
-      "source": "Yahoo Finance"
-    },
-    "VEA": {
-      "priceNative": 68.13,
-      "priceBRL": 387.26454599999994,
-      "currency": "USD",
-      "date": "2026-12-09",
-      "source": "Yahoo Finance"
-    },
-    "TFLO": {
-      "priceNative": 50.57,
-      "priceBRL": 287.449994,
-      "currency": "USD",
-      "date": "2026-12-09",
-      "source": "Yahoo Finance"
-    },
-    "BTCUSD": {
-      "priceNative": 48178.97,
-      "priceBRL": 273858.901274,
+      "priceNative": 646.73,
+      "priceBRL": 3719.6675950000003,
       "currency": "USD",
       "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
+    "AVUV": {
+      "priceNative": 113.54,
+      "priceBRL": 653.02531,
+      "currency": "USD",
+      "date": "2026-12-10",
+      "source": "Yahoo Finance"
+    },
+    "VEA": {
+      "priceNative": 65.86,
+      "priceBRL": 378.79379,
+      "currency": "USD",
+      "date": "2026-12-10",
+      "source": "Yahoo Finance"
+    },
+    "TFLO": {
+      "priceNative": 50.56,
+      "priceBRL": 290.79584,
+      "currency": "USD",
+      "date": "2026-12-10",
+      "source": "Yahoo Finance"
+    },
+    "BTCUSD": {
+      "priceNative": 46825.95,
+      "priceBRL": 269319.451425,
+      "currency": "USD",
+      "date": "2026-12-11",
+      "source": "Yahoo Finance"
+    },
     "TESOURO RENDA+ 2060": {
-      "priceNative": 252.39,
-      "priceBRL": 252.39,
+      "priceNative": 253.45,
+      "priceBRL": 253.45,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2079-12-15",
       "titleType": "Tesouro Renda+ Aposentadoria Extra"
     },
     "TESOURO SELIC 2027": {
-      "priceNative": 20466.0,
-      "priceBRL": 20466.0,
+      "priceNative": 20476.8,
+      "priceBRL": 20476.8,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2027-03-01",
       "titleType": "Tesouro Selic"
     },
     "TESOURO SELIC 2029": {
-      "priceNative": 20435.99,
-      "priceBRL": 20435.99,
+      "priceNative": 20449.62,
+      "priceBRL": 20449.62,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2029-03-01",
       "titleType": "Tesouro Selic"
     },
     "TESOURO SELIC 2031": {
-      "priceNative": 20359.04,
-      "priceBRL": 20359.04,
+      "priceNative": 20372.13,
+      "priceBRL": 20372.13,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2031-03-01",
       "titleType": "Tesouro Selic"
     },
     "TESOURO SELIC 2028": {
-      "priceNative": 20454.43,
-      "priceBRL": 20454.43,
+      "priceNative": 20465.7,
+      "priceBRL": 20465.7,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2028-03-01",
       "titleType": "Tesouro Selic"
     },
     "TESOURO PREFIXADO 2032": {
-      "priceNative": 504.39,
-      "priceBRL": 504.39,
+      "priceNative": 505.55,
+      "priceBRL": 505.55,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2032-01-01",
       "titleType": "Tesouro Prefixado"
     },
     "TESOURO PREFIXADO 2031": {
-      "priceNative": 918.98,
-      "priceBRL": 918.98,
+      "priceNative": 921.02,
+      "priceBRL": 921.02,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2031-01-01",
       "titleType": "Tesouro Prefixado com Juros Semestrais"
     },
     "TESOURO PREFIXADO 2029": {
-      "priceNative": 979.16,
-      "priceBRL": 979.16,
+      "priceNative": 981.23,
+      "priceBRL": 981.23,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2029-01-01",
       "titleType": "Tesouro Prefixado com Juros Semestrais"
     },
     "TESOURO PREFIXADO 2028": {
-      "priceNative": 871.83,
-      "priceBRL": 871.83,
+      "priceNative": 872.85,
+      "priceBRL": 872.85,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2028-01-01",
       "titleType": "Tesouro Prefixado"
     },
     "TESOURO PREFIXADO 2027": {
-      "priceNative": 1040.28,
-      "priceBRL": 1040.28,
+      "priceNative": 1040.8,
+      "priceBRL": 1040.8,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2027-01-01",
       "titleType": "Tesouro Prefixado com Juros Semestrais"
     },
     "TESOURO IPCA+ 2040": {
-      "priceNative": 1834.83,
-      "priceBRL": 1834.83,
+      "priceNative": 1828.58,
+      "priceBRL": 1828.58,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2040-08-15",
       "titleType": "Tesouro IPCA+"
     },
     "TESOURO IPCA+ 2060": {
-      "priceNative": 4121.3,
-      "priceBRL": 4121.3,
+      "priceNative": 4117.89,
+      "priceBRL": 4117.89,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2060-08-15",
       "titleType": "Tesouro IPCA+ com Juros Semestrais"
     },
     "TESOURO IPCA+ 2045": {
-      "priceNative": 1327.9,
-      "priceBRL": 1327.9,
+      "priceNative": 1323.9,
+      "priceBRL": 1323.9,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2045-05-15",
       "titleType": "Tesouro IPCA+"
     },
     "TESOURO IPCA+ 2055": {
-      "priceNative": 4096.53,
-      "priceBRL": 4096.53,
+      "priceNative": 4093.24,
+      "priceBRL": 4093.24,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2055-05-15",
       "titleType": "Tesouro IPCA+ com Juros Semestrais"
     },
     "TESOURO IPCA+ 2037": {
-      "priceNative": 4343.1,
-      "priceBRL": 4343.1,
+      "priceNative": 4332.41,
+      "priceBRL": 4332.41,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2037-05-15",
       "titleType": "Tesouro IPCA+ com Juros Semestrais"
     },
     "TESOURO IPCA+ 2030": {
-      "priceNative": 4673.95,
-      "priceBRL": 4673.95,
+      "priceNative": 4671.55,
+      "priceBRL": 4671.55,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2030-08-15",
       "titleType": "Tesouro IPCA+ com Juros Semestrais"
     },
     "TESOURO IPCA+ 2035": {
-      "priceNative": 2591.82,
-      "priceBRL": 2591.82,
+      "priceNative": 2592.87,
+      "priceBRL": 2592.87,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2035-05-15",
       "titleType": "Tesouro IPCA+"
     },
     "TESOURO IPCA+ 2032": {
-      "priceNative": 3163.77,
-      "priceBRL": 3163.77,
+      "priceNative": 3156.76,
+      "priceBRL": 3156.76,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2032-08-15",
       "titleType": "Tesouro IPCA+"
     },
     "TESOURO IPCA+ 2050": {
-      "priceNative": 911.55,
-      "priceBRL": 911.55,
+      "priceNative": 909.91,
+      "priceBRL": 909.91,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2050-08-15",
       "titleType": "Tesouro IPCA+"
     },
     "TESOURO IPCA+ 2029": {
-      "priceNative": 4039.13,
-      "priceBRL": 4039.13,
+      "priceNative": 4044.34,
+      "priceBRL": 4044.34,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2029-05-15",
       "titleType": "Tesouro IPCA+"
     },
     "TESOURO IGPM+ COM JUROS SEMESTRAIS 2031": {
-      "priceNative": 8192.81,
-      "priceBRL": 8192.81,
+      "priceNative": 8203.15,
+      "priceBRL": 8203.15,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2031-01-01",
       "titleType": "Tesouro IGPM+ com Juros Semestrais"
     },
     "TESOURO PREFIXADO 2035": {
-      "priceNative": 838.26,
-      "priceBRL": 838.26,
+      "priceNative": 838.72,
+      "priceBRL": 838.72,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2035-01-01",
       "titleType": "Tesouro Prefixado com Juros Semestrais"
     },
     "TESOURO PREFIXADO 2033": {
-      "priceNative": 871.56,
-      "priceBRL": 871.56,
+      "priceNative": 872.69,
+      "priceBRL": 872.69,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2033-01-01",
       "titleType": "Tesouro Prefixado com Juros Semestrais"
     },
     "TESOURO PREFIXADO 2037": {
-      "priceNative": 816.19,
-      "priceBRL": 816.19,
+      "priceNative": 815.4,
+      "priceBRL": 815.4,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2037-01-01",
       "titleType": "Tesouro Prefixado com Juros Semestrais"
@@ -457,19 +457,19 @@
       "source": "Tesouro Transparente"
     },
     "TESOURO EDUCA+ 2035": {
-      "priceNative": 2123.71,
-      "priceBRL": 2123.71,
+      "priceNative": 2115.6,
+      "priceBRL": 2115.6,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2040-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2041": {
-      "priceNative": 1415.42,
-      "priceBRL": 1415.42,
+      "priceNative": 1411.41,
+      "priceBRL": 1411.41,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2046-12-15",
       "titleType": "Tesouro Educa+"
@@ -482,55 +482,55 @@
       "source": "Tesouro Transparente"
     },
     "TESOURO EDUCA+ 2031": {
-      "priceNative": 2781.38,
-      "priceBRL": 2781.38,
+      "priceNative": 2778.7,
+      "priceBRL": 2778.7,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2036-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2032": {
-      "priceNative": 2594.87,
-      "priceBRL": 2594.87,
+      "priceNative": 2591.88,
+      "priceBRL": 2591.88,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2037-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2042": {
-      "priceNative": 1320.34,
-      "priceBRL": 1320.34,
+      "priceNative": 1316.36,
+      "priceBRL": 1316.36,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2047-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2037": {
-      "priceNative": 1856.84,
-      "priceBRL": 1856.84,
+      "priceNative": 1850.67,
+      "priceBRL": 1850.67,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2042-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2036": {
-      "priceNative": 1987.52,
-      "priceBRL": 1987.52,
+      "priceNative": 1979.19,
+      "priceBRL": 1979.19,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2041-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2033": {
-      "priceNative": 2423.08,
-      "priceBRL": 2423.08,
+      "priceNative": 2419.84,
+      "priceBRL": 2419.84,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2038-12-15",
       "titleType": "Tesouro Educa+"
@@ -543,19 +543,19 @@
       "source": "Tesouro Transparente"
     },
     "TESOURO EDUCA+ 2030": {
-      "priceNative": 2987.27,
-      "priceBRL": 2987.27,
+      "priceNative": 2984.94,
+      "priceBRL": 2984.94,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2035-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2040": {
-      "priceNative": 1515.17,
-      "priceBRL": 1515.17,
+      "priceNative": 1511.16,
+      "priceBRL": 1511.16,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2045-12-15",
       "titleType": "Tesouro Educa+"
@@ -568,10 +568,10 @@
       "source": "Tesouro Transparente"
     },
     "TESOURO EDUCA+ 2038": {
-      "priceNative": 1735.25,
-      "priceBRL": 1735.25,
+      "priceNative": 1731.31,
+      "priceBRL": 1731.31,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2043-12-15",
       "titleType": "Tesouro Educa+"
@@ -584,19 +584,19 @@
       "source": "Tesouro Transparente"
     },
     "TESOURO EDUCA+ 2034": {
-      "priceNative": 2268.66,
-      "priceBRL": 2268.66,
+      "priceNative": 2263.02,
+      "priceBRL": 2263.02,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2039-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2039": {
-      "priceNative": 1622.35,
-      "priceBRL": 1622.35,
+      "priceNative": 1618.36,
+      "priceBRL": 1618.36,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2044-12-15",
       "titleType": "Tesouro Educa+"
@@ -609,316 +609,316 @@
       "source": "Tesouro Transparente"
     },
     "TESOURO EDUCA+ 2043": {
-      "priceNative": 1229.43,
-      "priceBRL": 1229.43,
+      "priceNative": 1227.71,
+      "priceBRL": 1227.71,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2048-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO RENDA+ 2065": {
-      "priceNative": 177.67,
-      "priceBRL": 177.67,
+      "priceNative": 178.49,
+      "priceBRL": 178.49,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2084-12-15",
       "titleType": "Tesouro Renda+ Aposentadoria Extra"
     },
     "TESOURO RENDA+ 2050": {
-      "priceNative": 512.34,
-      "priceBRL": 512.34,
+      "priceNative": 514.01,
+      "priceBRL": 514.01,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2069-12-15",
       "titleType": "Tesouro Renda+ Aposentadoria Extra"
     },
     "TESOURO RENDA+ 2045": {
-      "priceNative": 728.91,
-      "priceBRL": 728.91,
+      "priceNative": 729.19,
+      "priceBRL": 729.19,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2064-12-15",
       "titleType": "Tesouro Renda+ Aposentadoria Extra"
     },
     "TESOURO RENDA+ 2030": {
-      "priceNative": 2062.27,
-      "priceBRL": 2062.27,
+      "priceNative": 2058.98,
+      "priceBRL": 2058.98,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2049-12-15",
       "titleType": "Tesouro Renda+ Aposentadoria Extra"
     },
     "TESOURO RENDA+ 2055": {
-      "priceNative": 359.78,
-      "priceBRL": 359.78,
+      "priceNative": 361.11,
+      "priceBRL": 361.11,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2074-12-15",
       "titleType": "Tesouro Renda+ Aposentadoria Extra"
     },
     "TESOURO RENDA+ 2035": {
-      "priceNative": 1460.39,
-      "priceBRL": 1460.39,
+      "priceNative": 1456.7,
+      "priceBRL": 1456.7,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2054-12-15",
       "titleType": "Tesouro Renda+ Aposentadoria Extra"
     },
     "TESOURO RENDA+ 2040": {
-      "priceNative": 1035.89,
-      "priceBRL": 1035.89,
+      "priceNative": 1034.3,
+      "priceBRL": 1034.3,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2059-12-15",
       "titleType": "Tesouro Renda+ Aposentadoria Extra"
     },
     "TESOURO EDUCA+ 2026": {
-      "priceNative": 4025.64,
-      "priceBRL": 4025.64,
+      "priceNative": 4025.42,
+      "priceBRL": 4025.42,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2031-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2027": {
-      "priceNative": 3733.08,
-      "priceBRL": 3733.08,
+      "priceNative": 3731.04,
+      "priceBRL": 3731.04,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2032-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2028": {
-      "priceNative": 3464.44,
-      "priceBRL": 3464.44,
+      "priceNative": 3461.61,
+      "priceBRL": 3461.61,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2033-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2025": {
-      "priceNative": 3416.17,
-      "priceBRL": 3416.17,
+      "priceNative": 3416.88,
+      "priceBRL": 3416.88,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2030-12-15",
       "titleType": "Tesouro Educa+"
     },
     "TESOURO EDUCA+ 2029": {
-      "priceNative": 3216.23,
-      "priceBRL": 3216.23,
+      "priceNative": 3212.71,
+      "priceBRL": 3212.71,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Tesouro Transparente",
       "maturity": "2034-12-15",
       "titleType": "Tesouro Educa+"
     },
     "VTV": {
-      "priceNative": 224.2,
-      "priceBRL": 1274.39764,
+      "priceNative": 218.57,
+      "priceBRL": 1257.105355,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "AVDV": {
-      "priceNative": 102.69,
-      "priceBRL": 583.7104979999999,
+      "priceNative": 99.81,
+      "priceBRL": 574.057215,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "VWO": {
-      "priceNative": 54.16,
-      "priceBRL": 307.856272,
+      "priceNative": 52.7,
+      "priceBRL": 303.10405000000003,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "AVES": {
-      "priceNative": 58.77,
-      "priceBRL": 334.060434,
+      "priceNative": 57.18,
+      "priceBRL": 328.87077,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "NU": {
-      "priceNative": 13.03,
-      "priceBRL": 74.06512599999999,
+      "priceNative": 12.23,
+      "priceBRL": 70.340845,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "AAPL": {
-      "priceNative": 352.27,
-      "priceBRL": 2002.3731339999997,
+      "priceNative": 341.43,
+      "priceBRL": 1963.734645,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "MSFT": {
-      "priceNative": 457.89,
-      "priceBRL": 2602.7383379999997,
+      "priceNative": 441.6,
+      "priceBRL": 2539.8624,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "GOOGL": {
-      "priceNative": 282.54,
-      "priceBRL": 1606.013868,
+      "priceNative": 271.98,
+      "priceBRL": 1564.2929700000002,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "AMZN": {
-      "priceNative": 257.55,
-      "priceBRL": 1463.96571,
+      "priceNative": 249.89,
+      "priceBRL": 1437.242335,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "NVDA": {
-      "priceNative": 132.82,
-      "priceBRL": 754.9754439999999,
+      "priceNative": 125.57,
+      "priceBRL": 722.2158549999999,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "META": {
-      "priceNative": 651.17,
-      "priceBRL": 3701.3805139999995,
+      "priceNative": 649.34,
+      "priceBRL": 3734.6790100000003,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "JPM": {
-      "priceNative": 312.69,
-      "priceBRL": 1777.392498,
+      "priceNative": 303.18,
+      "priceBRL": 1743.7397700000001,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "XOM": {
-      "priceNative": 163.31,
-      "priceBRL": 928.286702,
+      "priceNative": 161.01,
+      "priceBRL": 926.0490149999999,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "BRK-B": {
-      "priceNative": 571.49,
-      "priceBRL": 3248.4634579999997,
+      "priceNative": 563.55,
+      "priceBRL": 3241.2578249999997,
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "BOVA11": {
-      "priceNative": 165.88,
-      "priceBRL": 165.88,
+      "priceNative": 162.94,
+      "priceBRL": 162.94,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "BOVV11": {
-      "priceNative": 173.95,
-      "priceBRL": 173.95,
+      "priceNative": 171.3,
+      "priceBRL": 171.3,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "PIBB11": {
-      "priceNative": 300.42,
-      "priceBRL": 300.42,
+      "priceNative": 297.21,
+      "priceBRL": 297.21,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "SMAL11": {
-      "priceNative": 100.91,
-      "priceBRL": 100.91,
+      "priceNative": 98.0,
+      "priceBRL": 98.0,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "DIVO11": {
-      "priceNative": 120.06,
-      "priceBRL": 120.06,
+      "priceNative": 118.1,
+      "priceBRL": 118.1,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "IVVB11": {
-      "priceNative": 466.2,
-      "priceBRL": 466.2,
+      "priceNative": 460.0,
+      "priceBRL": 460.0,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "SPXI11": {
-      "priceNative": 56.48,
-      "priceBRL": 56.48,
+      "priceNative": 55.9,
+      "priceBRL": 55.9,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "NASD11": {
-      "priceNative": 21.26,
-      "priceBRL": 21.26,
+      "priceNative": 20.91,
+      "priceBRL": 20.91,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "WRLD11": {
-      "priceNative": 154.55,
-      "priceBRL": 154.55,
+      "priceNative": 152.65,
+      "priceBRL": 152.65,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ACWI11": {
-      "priceNative": 18.06,
-      "priceBRL": 18.06,
+      "priceNative": 17.79,
+      "priceBRL": 17.79,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "XINA11": {
-      "priceNative": 6.93,
-      "priceBRL": 6.93,
+      "priceNative": 6.97,
+      "priceBRL": 6.97,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "HASH11": {
-      "priceNative": 36.88,
-      "priceBRL": 36.88,
+      "priceNative": 35.69,
+      "priceBRL": 35.69,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "QETH11": {
-      "priceNative": 6.14,
-      "priceBRL": 6.14,
+      "priceNative": 5.97,
+      "priceBRL": 5.97,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "GOLD11": {
-      "priceNative": 22.61,
-      "priceBRL": 22.61,
+      "priceNative": 22.07,
+      "priceBRL": 22.07,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ECOO11": {
@@ -929,45 +929,45 @@
       "source": "Yahoo Finance"
     },
     "MATB11": {
-      "priceNative": 58.98,
-      "priceBRL": 58.98,
+      "priceNative": 57.4,
+      "priceBRL": 57.4,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "FIND11": {
-      "priceNative": 162.43,
-      "priceBRL": 162.43,
+      "priceNative": 159.23,
+      "priceBRL": 159.23,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "IMAB11": {
-      "priceNative": 121.72,
-      "priceBRL": 121.72,
+      "priceNative": 121.81,
+      "priceBRL": 121.81,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "B5P211": {
-      "priceNative": 116.06,
-      "priceBRL": 116.06,
+      "priceNative": 116.21,
+      "priceBRL": 116.21,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "IRFM11": {
       "priceNative": 107.76,
       "priceBRL": 107.76,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "LFTB11": {
-      "priceNative": 130.16,
-      "priceBRL": 130.16,
+      "priceNative": 130.26,
+      "priceBRL": 130.26,
       "currency": "BRL",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     }
   }
