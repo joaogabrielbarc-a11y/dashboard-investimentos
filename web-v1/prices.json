@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:25:48.016617-03:00",
+  "updatedAt": "2026-12-13T07:11:17.662268-03:00",
   "fxUsdBrl": 5.7445,
   "prices": {
     "CPFE3": {
@@ -178,10 +178,10 @@
       "source": "Yahoo Finance"
     },
     "BTCUSD": {
-      "priceNative": 47633.33,
-      "priceBRL": 273629.664185,
+      "priceNative": 47974.04,
+      "priceBRL": 275586.87278000003,
       "currency": "USD",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "source": "Yahoo Finance"
     },
     "TESOURO RENDA+ 2060": {
