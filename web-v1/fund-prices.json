@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T07:14:04.371430-03:00",
+  "updatedAt": "2026-12-14T07:58:11.765688-03:00",
   "source": "CVM Informe Diário",
   "tracked": [
     "04609220000178",
@@ -126,10 +126,10 @@
       "source": "CVM Informe Diário"
     },
     "34839865000168": {
-      "priceNative": 1.523969820445,
-      "priceBRL": 1.523969820445,
+      "priceNative": 0.0,
+      "priceBRL": 0.0,
       "currency": "BRL",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "CVM Informe Diário"
     },
     "35420532000162": {
