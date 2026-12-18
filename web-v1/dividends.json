@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:44:35.462197-03:00",
+  "updatedAt": "2026-12-18T05:39:18.208256-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -897,6 +897,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-12-14",
+      "paymentDate": "2026-12-14",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "HGCR11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -1007,6 +1018,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-12-07",
+      "paymentDate": "2026-12-07",
+      "amount": 0.22,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GARE11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -1016,6 +1038,28 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-12-04",
+      "paymentDate": "2026-12-04",
+      "amount": 1.48,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-12-02",
+      "paymentDate": "2026-12-02",
+      "amount": 0.25,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "TFLO",
@@ -1150,6 +1194,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-11-19",
+      "paymentDate": "2026-11-19",
+      "amount": 0.98,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "XOM",
       "className": "Stocks",
       "type": "Dividendos",
@@ -1192,6 +1247,17 @@
       "currency": "USD",
       "source": "Nasdaq",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-11-12",
+      "paymentDate": "2026-11-12",
+      "amount": 0.27,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "V",
@@ -1524,6 +1590,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-09-21",
+      "paymentDate": "2026-09-21",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "VWO",
       "className": "ETFs Internacionais",
       "type": "Dividendos",
@@ -1667,6 +1744,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-09-10",
+      "paymentDate": "2026-09-10",
+      "amount": 0.25,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "MSFT",
       "className": "Stocks",
       "type": "Cash",
@@ -1739,6 +1827,28 @@
       "exDate": "2026-09-08",
       "paymentDate": "2026-09-08",
       "amount": 0.536,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-09-04",
+      "paymentDate": "2026-09-04",
+      "amount": 1.48,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-09-04",
+      "paymentDate": "2026-09-04",
+      "amount": 0.22,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -1920,6 +2030,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-08-20",
+      "paymentDate": "2026-08-20",
+      "amount": 0.91,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "XOM",
       "className": "Stocks",
       "type": "Dividendos",
@@ -1984,6 +2105,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-08-10",
+      "paymentDate": "2026-08-10",
+      "amount": 0.27,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -2426,6 +2558,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-06-15",
+      "paymentDate": "2026-06-15",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "KO",
       "className": "Stocks",
       "type": "Dividendos",
@@ -2547,6 +2690,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-06-08",
+      "paymentDate": "2026-06-08",
+      "amount": 0.22,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GARE11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -2556,6 +2710,28 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-06-05",
+      "paymentDate": "2026-06-05",
+      "amount": 1.48,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-06-04",
+      "paymentDate": "2026-06-04",
+      "amount": 0.25,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "TFLO",
@@ -2644,6 +2820,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-05-21",
+      "paymentDate": "2026-05-21",
+      "amount": 0.91,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "PETR4",
@@ -2743,6 +2930,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-05-11",
+      "paymentDate": "2026-05-11",
+      "amount": 0.27,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -3119,6 +3317,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-03-16",
+      "paymentDate": "2026-03-16",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GOOGL",
       "className": "Stocks",
       "type": "Cash",
@@ -3185,6 +3394,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-03-11",
+      "paymentDate": "2026-03-11",
+      "amount": 0.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "BBAS3",
       "className": "Ações",
       "type": "JSCP",
@@ -3229,6 +3449,17 @@
       "paymentDateEstimated": true
     },
     {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-03-09",
+      "paymentDate": "2026-03-09",
+      "amount": 0.21,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -3238,6 +3469,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-03-06",
+      "paymentDate": "2026-03-06",
+      "amount": 1.423,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -3438,6 +3680,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-02-19",
+      "paymentDate": "2026-02-19",
+      "amount": 0.91,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "TRXF11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -3502,6 +3755,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2026-02-09",
+      "paymentDate": "2026-02-09",
+      "amount": 0.26,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -4043,6 +4307,17 @@
       "paymentDateEstimated": true
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-12-15",
+      "paymentDate": "2025-12-15",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GOOGL",
       "className": "Stocks",
       "type": "Cash",
@@ -4131,6 +4406,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-12-08",
+      "paymentDate": "2025-12-08",
+      "amount": 0.21,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -4140,6 +4426,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-12-05",
+      "paymentDate": "2025-12-05",
+      "amount": 1.423,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -4162,6 +4459,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-12-04",
+      "paymentDate": "2025-12-04",
+      "amount": 0.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "TFLO",
@@ -4296,6 +4604,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-11-20",
+      "paymentDate": "2025-11-20",
+      "amount": 0.91,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "CPFE3",
       "className": "Ações",
       "type": "Dividendos",
@@ -4371,6 +4690,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-11-10",
+      "paymentDate": "2025-11-10",
+      "amount": 0.26,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -4703,6 +5033,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-09-22",
+      "paymentDate": "2025-09-22",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "VWO",
       "className": "ETFs Internacionais",
       "type": "Dividendos",
@@ -4769,6 +5110,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-09-11",
+      "paymentDate": "2025-09-11",
+      "amount": 0.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "MSFT",
       "className": "Stocks",
       "type": "Cash",
@@ -4780,6 +5132,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-09-08",
+      "paymentDate": "2025-09-08",
+      "amount": 0.21,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -4789,6 +5152,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-09-05",
+      "paymentDate": "2025-09-05",
+      "amount": 1.423,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -4989,6 +5363,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-08-21",
+      "paymentDate": "2025-08-21",
+      "amount": 0.83,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "BRBI11",
       "className": "Ações",
       "type": "Dividendos",
@@ -5061,6 +5446,17 @@
       "exDate": "2025-08-12",
       "paymentDate": "2025-08-12",
       "amount": 0.59,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-08-11",
+      "paymentDate": "2025-08-11",
+      "amount": 0.26,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -5528,6 +5924,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-06-16",
+      "paymentDate": "2025-06-16",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GOOGL",
       "className": "Stocks",
       "type": "Cash",
@@ -5605,6 +6012,28 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-06-11",
+      "paymentDate": "2025-06-11",
+      "amount": 0.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-06-09",
+      "paymentDate": "2025-06-09",
+      "amount": 0.21,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -5614,6 +6043,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-06-06",
+      "paymentDate": "2025-06-06",
+      "amount": 1.423,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -5759,6 +6199,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-05-15",
+      "paymentDate": "2025-05-15",
+      "amount": 0.83,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "HGCR11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -5787,6 +6238,17 @@
       "exDate": "2025-05-13",
       "paymentDate": "2025-05-13",
       "amount": 0.59,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-05-12",
+      "paymentDate": "2025-05-12",
+      "amount": 0.26,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -6309,6 +6771,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-03-14",
+      "paymentDate": "2025-03-14",
+      "amount": 0.525,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "KO",
       "className": "Stocks",
       "type": "Dividendos",
@@ -6329,6 +6802,17 @@
       "currency": "USD",
       "source": "Nasdaq",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-03-12",
+      "paymentDate": "2025-03-12",
+      "amount": 0.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "GGRC11",
@@ -6362,6 +6846,28 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-03-10",
+      "paymentDate": "2025-03-10",
+      "amount": 0.2,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-03-07",
+      "paymentDate": "2025-03-07",
+      "amount": 1.355,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITUB4",
@@ -6551,6 +7057,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-02-20",
+      "paymentDate": "2025-02-20",
+      "amount": 0.83,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "JNJ",
       "className": "Stocks",
       "type": "Dividendos",
@@ -6648,6 +7165,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2025-02-10",
+      "paymentDate": "2025-02-10",
+      "amount": 0.25,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -7123,6 +7651,17 @@
       "paymentDateEstimated": true
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-12-16",
+      "paymentDate": "2024-12-16",
+      "amount": 0.5,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GOOGL",
       "className": "Stocks",
       "type": "Cash",
@@ -7189,6 +7728,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-12-09",
+      "paymentDate": "2024-12-09",
+      "amount": 0.2,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -7198,6 +7748,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-12-06",
+      "paymentDate": "2024-12-06",
+      "amount": 1.355,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -7231,6 +7792,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-12-05",
+      "paymentDate": "2024-12-05",
+      "amount": 0.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITSA4",
@@ -7365,6 +7937,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-11-21",
+      "paymentDate": "2024-11-21",
+      "amount": 0.83,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "XOM",
       "className": "Stocks",
       "type": "Dividendos",
@@ -7429,6 +8012,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-11-08",
+      "paymentDate": "2024-11-08",
+      "amount": 0.25,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -7783,6 +8377,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-09-16",
+      "paymentDate": "2024-09-16",
+      "amount": 0.5,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GOOGL",
       "className": "Stocks",
       "type": "Cash",
@@ -7827,6 +8432,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-09-12",
+      "paymentDate": "2024-09-12",
+      "amount": 0.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "MSFT",
       "className": "Stocks",
       "type": "Cash",
@@ -7838,6 +8454,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-09-09",
+      "paymentDate": "2024-09-09",
+      "amount": 0.2,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -7847,6 +8474,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-09-06",
+      "paymentDate": "2024-09-06",
+      "amount": 1.355,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -8091,6 +8729,17 @@
       "paymentDateEstimated": true
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-08-15",
+      "paymentDate": "2024-08-15",
+      "amount": 0.75,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "AAPL",
       "className": "Stocks",
       "type": "Cash",
@@ -8122,6 +8771,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-08-12",
+      "paymentDate": "2024-08-12",
+      "amount": 0.25,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "V",
@@ -8707,6 +9367,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-06-14",
+      "paymentDate": "2024-06-14",
+      "amount": 0.5,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "KO",
       "className": "Stocks",
       "type": "Dividendos",
@@ -8740,6 +9411,28 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-06-11",
+      "paymentDate": "2024-06-11",
+      "amount": 0.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "GOOGL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-06-10",
+      "paymentDate": "2024-06-10",
+      "amount": 0.2,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -8749,6 +9442,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-06-07",
+      "paymentDate": "2024-06-07",
+      "amount": 1.355,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "LVBI11",
@@ -8927,6 +9631,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-05-15",
+      "paymentDate": "2024-05-15",
+      "amount": 0.75,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "HGCR11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -8958,6 +9673,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-05-10",
+      "paymentDate": "2024-05-10",
+      "amount": 0.25,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "GGRC11",
@@ -9510,6 +10236,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-03-05",
+      "paymentDate": "2024-03-05",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "TFLO",
       "className": "ETFs Internacionais",
       "type": "Dividendos",
@@ -9541,6 +10278,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-02-29",
+      "paymentDate": "2024-02-29",
+      "amount": 1.265,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "BBAS3",
@@ -9607,6 +10355,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "META",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-02-21",
+      "paymentDate": "2024-02-21",
+      "amount": 0.5,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "PETR4",
@@ -9697,12 +10456,34 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-02-14",
+      "paymentDate": "2024-02-14",
+      "amount": 0.75,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "XOM",
       "className": "Stocks",
       "type": "Dividendos",
       "exDate": "2024-02-13",
       "paymentDate": "2024-02-13",
       "amount": 0.95,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2024-02-09",
+      "paymentDate": "2024-02-09",
+      "amount": 0.24,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -10302,6 +11083,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-12-05",
+      "paymentDate": "2023-12-05",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "VALE3",
       "className": "Ações",
       "type": "JSCP",
@@ -10366,6 +11158,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-11-30",
+      "paymentDate": "2023-11-30",
+      "amount": 1.265,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "KO",
@@ -10522,12 +11325,34 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-11-15",
+      "paymentDate": "2023-11-15",
+      "amount": 0.75,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "XOM",
       "className": "Stocks",
       "type": "Dividendos",
       "exDate": "2023-11-14",
       "paymentDate": "2023-11-14",
       "amount": 0.95,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-11-10",
+      "paymentDate": "2023-11-10",
+      "amount": 0.24,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -10995,6 +11820,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-09-06",
+      "paymentDate": "2023-09-06",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "VALE3",
       "className": "Ações",
       "type": "JSCP",
@@ -11037,6 +11873,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-08-31",
+      "paymentDate": "2023-08-31",
+      "amount": 1.265,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITUB4",
@@ -11237,6 +12084,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-08-16",
+      "paymentDate": "2023-08-16",
+      "amount": 0.68,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "XOM",
       "className": "Stocks",
       "type": "Dividendos",
@@ -11268,6 +12126,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-08-11",
+      "paymentDate": "2023-08-11",
+      "amount": 0.24,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "V",
@@ -11842,6 +12711,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-06-07",
+      "paymentDate": "2023-06-07",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "LVBI11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -11870,6 +12750,17 @@
       "exDate": "2023-06-01",
       "paymentDate": "2023-06-01",
       "amount": 0.219,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-06-01",
+      "paymentDate": "2023-06-01",
+      "amount": 1.265,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -11963,6 +12854,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-05-17",
+      "paymentDate": "2023-05-17",
+      "amount": 0.68,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "CPFE3",
       "className": "Ações",
       "type": "Dividendos",
@@ -12005,6 +12907,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-05-12",
+      "paymentDate": "2023-05-12",
+      "amount": 0.24,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "V",
@@ -12469,6 +13382,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-03-07",
+      "paymentDate": "2023-03-07",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "LVBI11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -12533,6 +13457,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-03-02",
+      "paymentDate": "2023-03-02",
+      "amount": 1.15,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "TFLO",
@@ -12623,6 +13558,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-02-15",
+      "paymentDate": "2023-02-15",
+      "amount": 0.68,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "TRXF11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -12651,6 +13597,17 @@
       "exDate": "2023-02-13",
       "paymentDate": "2023-02-13",
       "amount": 0.91,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2023-02-10",
+      "paymentDate": "2023-02-10",
+      "amount": 0.23,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -13239,6 +14196,17 @@
       "paymentDateEstimated": true
     },
     {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-12-01",
+      "paymentDate": "2022-12-01",
+      "amount": 1.15,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "ITUB4",
       "className": "Ações",
       "type": "JSCP",
@@ -13259,6 +14227,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-11-30",
+      "paymentDate": "2022-11-30",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "KO",
@@ -13349,6 +14328,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-11-16",
+      "paymentDate": "2022-11-16",
+      "amount": 0.68,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "ITSA4",
       "className": "Ações",
       "type": "Bonificação",
@@ -13435,6 +14425,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-11-04",
+      "paymentDate": "2022-11-04",
+      "amount": 0.23,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "TFLO",
@@ -13800,6 +14801,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-09-07",
+      "paymentDate": "2022-09-07",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "VALE3",
       "className": "Ações",
       "type": "JSCP",
@@ -13828,6 +14840,17 @@
       "exDate": "2022-09-01",
       "paymentDate": "2022-09-01",
       "amount": 0.095,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-09-01",
+      "paymentDate": "2022-09-01",
+      "amount": 1.15,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -14020,6 +15043,17 @@
       "paymentDateEstimated": true
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-08-17",
+      "paymentDate": "2022-08-17",
+      "amount": 0.62,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "TRXF11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -14106,6 +15140,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-08-05",
+      "paymentDate": "2022-08-05",
+      "amount": 0.23,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "TFLO",
@@ -14592,6 +15637,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-06-08",
+      "paymentDate": "2022-06-08",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -14612,6 +15668,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-06-02",
+      "paymentDate": "2022-06-02",
+      "amount": 1.15,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "TFLO",
@@ -14697,6 +15764,17 @@
       "exDate": "2022-05-23",
       "paymentDate": "2022-05-23",
       "amount": 1.13,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-05-18",
+      "paymentDate": "2022-05-18",
+      "amount": 0.62,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -14821,6 +15899,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-05-06",
+      "paymentDate": "2022-05-06",
+      "amount": 0.23,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "CMIG4",
@@ -15318,6 +16407,28 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-03-03",
+      "paymentDate": "2022-03-03",
+      "amount": 1.075,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-03-02",
+      "paymentDate": "2022-03-02",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "ITUB4",
       "className": "Ações",
       "type": "JSCP",
@@ -15390,6 +16501,17 @@
       "exDate": "2022-02-18",
       "paymentDate": "2022-02-18",
       "amount": 1.06,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-02-16",
+      "paymentDate": "2022-02-16",
+      "amount": 0.62,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -15481,6 +16603,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2022-02-04",
+      "paymentDate": "2022-02-04",
+      "amount": 0.22,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITUB4",
@@ -15989,6 +17122,28 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-12-02",
+      "paymentDate": "2021-12-02",
+      "amount": 1.075,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-12-01",
+      "paymentDate": "2021-12-01",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "ITUB4",
       "className": "Ações",
       "type": "JSCP",
@@ -16061,6 +17216,17 @@
       "exDate": "2021-11-22",
       "paymentDate": "2021-11-22",
       "amount": 1.06,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-11-17",
+      "paymentDate": "2021-11-17",
+      "amount": 0.62,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -16185,6 +17351,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-11-05",
+      "paymentDate": "2021-11-05",
+      "amount": 0.22,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITUB4",
@@ -16539,6 +17716,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-09-02",
+      "paymentDate": "2021-09-02",
+      "amount": 1.075,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "ITUB4",
       "className": "Ações",
       "type": "Dividendos",
@@ -16559,6 +17747,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-08-31",
+      "paymentDate": "2021-08-31",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "BBAS3",
@@ -16726,6 +17925,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-08-18",
+      "paymentDate": "2021-08-18",
+      "amount": 0.56,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "TRXF11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -16812,6 +18022,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-08-06",
+      "paymentDate": "2021-08-06",
+      "amount": 0.22,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITUB4",
@@ -17243,6 +18464,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-06-09",
+      "paymentDate": "2021-06-09",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -17274,6 +18506,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-06-03",
+      "paymentDate": "2021-06-03",
+      "amount": 1.075,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITUB4",
@@ -17408,6 +18651,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-05-19",
+      "paymentDate": "2021-05-19",
+      "amount": 0.56,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "TRXF11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -17494,6 +18748,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-05-07",
+      "paymentDate": "2021-05-07",
+      "amount": 0.22,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "ITUB4",
@@ -17936,6 +19201,17 @@
       "paymentDateEstimated": false
     },
     {
+      "ticker": "NVDA",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-03-09",
+      "paymentDate": "2021-03-09",
+      "amount": 0.004,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
       "ticker": "GGRC11",
       "className": "Fundos Imobiliários",
       "type": "Dividendos",
@@ -17967,6 +19243,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "PEP",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-03-04",
+      "paymentDate": "2021-03-04",
+      "amount": 1.023,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "BBAS3",
@@ -18052,6 +19339,17 @@
       "exDate": "2021-02-22",
       "paymentDate": "2021-02-22",
       "amount": 1.01,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
+    },
+    {
+      "ticker": "MSFT",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-02-17",
+      "paymentDate": "2021-02-17",
+      "amount": 0.56,
       "currency": "USD",
       "source": "Yahoo Finance (data ex como referência)",
       "paymentDateEstimated": true
@@ -18143,6 +19441,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "AAPL",
+      "className": "Stocks",
+      "type": "Dividendos",
+      "exDate": "2021-02-05",
+      "paymentDate": "2021-02-05",
+      "amount": 0.205,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "TFLO",
