@@ -1,138 +1,138 @@
 {
-  "updatedAt": "2026-12-17T23:40:10.748757-03:00",
-  "fxUsdBrl": 5.6648,
+  "updatedAt": "2026-12-18T23:30:28.922207-03:00",
+  "fxUsdBrl": 5.6782,
   "prices": {
     "CPFE3": {
-      "priceNative": 42.54,
-      "priceBRL": 42.54,
+      "priceNative": 42.03,
+      "priceBRL": 42.03,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "BBSE3": {
-      "priceNative": 35.54,
-      "priceBRL": 35.54,
+      "priceNative": 35.85,
+      "priceBRL": 35.85,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "BBAS3": {
-      "priceNative": 15.17,
-      "priceBRL": 15.17,
+      "priceNative": 15.13,
+      "priceBRL": 15.13,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "PETR4": {
-      "priceNative": 40.09,
-      "priceBRL": 40.09,
+      "priceNative": 40.69,
+      "priceBRL": 40.69,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "SAPR4": {
-      "priceNative": 6.65,
-      "priceBRL": 6.65,
+      "priceNative": 6.52,
+      "priceBRL": 6.52,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "ISAE4": {
-      "priceNative": 26.16,
-      "priceBRL": 26.16,
+      "priceNative": 25.92,
+      "priceBRL": 25.92,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "VALE3": {
-      "priceNative": 55.1,
-      "priceBRL": 55.1,
+      "priceNative": 55.02,
+      "priceBRL": 55.02,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "ITSA4": {
-      "priceNative": 12.67,
-      "priceBRL": 12.67,
+      "priceNative": 12.68,
+      "priceBRL": 12.68,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "WIZC3": {
-      "priceNative": 6.42,
-      "priceBRL": 6.42,
+      "priceNative": 6.28,
+      "priceBRL": 6.28,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "TAEE11": {
-      "priceNative": 38.97,
-      "priceBRL": 38.97,
+      "priceNative": 38.35,
+      "priceBRL": 38.35,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "CMIG4": {
-      "priceNative": 11.23,
-      "priceBRL": 11.23,
+      "priceNative": 11.22,
+      "priceBRL": 11.22,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "ITUB4": {
-      "priceNative": 38.31,
-      "priceBRL": 38.31,
+      "priceNative": 38.39,
+      "priceBRL": 38.39,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "BBDC3": {
-      "priceNative": 12.85,
-      "priceBRL": 12.85,
+      "priceNative": 12.91,
+      "priceBRL": 12.91,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "FIQE3": {
       "priceNative": 7.04,
       "priceBRL": 7.04,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "BRBI11": {
-      "priceNative": 9.09,
-      "priceBRL": 9.09,
+      "priceNative": 9.02,
+      "priceBRL": 9.02,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "GGRC11": {
-      "priceNative": 7.96,
-      "priceBRL": 7.96,
+      "priceNative": 8.02,
+      "priceBRL": 8.02,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "XPML11": {
-      "priceNative": 84.0,
-      "priceBRL": 84.0,
+      "priceNative": 84.9,
+      "priceBRL": 84.9,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "GARE11": {
-      "priceNative": 7.54,
-      "priceBRL": 7.54,
+      "priceNative": 7.83,
+      "priceBRL": 7.83,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "HGCR11": {
-      "priceNative": 81.3,
-      "priceBRL": 81.3,
+      "priceNative": 83.9,
+      "priceBRL": 83.9,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "LVBI11": {
@@ -143,45 +143,45 @@
       "source": "Yahoo Finance"
     },
     "TRXF11": {
-      "priceNative": 47.5,
-      "priceBRL": 47.5,
+      "priceNative": 47.0,
+      "priceBRL": 47.0,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "VOO": {
-      "priceNative": 660.95,
-      "priceBRL": 3744.14956,
+      "priceNative": 670.7,
+      "priceBRL": 3808.3687400000003,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "AVUV": {
-      "priceNative": 110.32,
-      "priceBRL": 624.9407359999999,
+      "priceNative": 111.42,
+      "priceBRL": 632.6650440000001,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "VEA": {
-      "priceNative": 65.83,
-      "priceBRL": 372.91378399999996,
+      "priceNative": 64.67,
+      "priceBRL": 367.209194,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "TFLO": {
-      "priceNative": 50.6,
-      "priceBRL": 286.63888,
+      "priceNative": 50.43,
+      "priceBRL": 286.351626,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "BTCUSD": {
-      "priceNative": 44468.44,
-      "priceBRL": 251904.818912,
+      "priceNative": 46901.47,
+      "priceBRL": 266315.926954,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "TESOURO RENDA+ 2060": {
@@ -726,248 +726,248 @@
       "titleType": "Tesouro Educa+"
     },
     "VTV": {
-      "priceNative": 217.88,
-      "priceBRL": 1234.2466239999999,
+      "priceNative": 220.05,
+      "priceBRL": 1249.48791,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "AVDV": {
-      "priceNative": 99.05,
-      "priceBRL": 561.09844,
+      "priceNative": 99.1,
+      "priceBRL": 562.70962,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "VWO": {
-      "priceNative": 53.9,
-      "priceBRL": 305.33272,
+      "priceNative": 52.64,
+      "priceBRL": 298.90044800000004,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "AVES": {
-      "priceNative": 57.24,
-      "priceBRL": 324.253152,
+      "priceNative": 56.88,
+      "priceBRL": 322.976016,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "NU": {
-      "priceNative": 12.64,
-      "priceBRL": 71.603072,
+      "priceNative": 12.76,
+      "priceBRL": 72.453832,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "AAPL": {
-      "priceNative": 328.73,
-      "priceBRL": 1862.189704,
+      "priceNative": 337.76,
+      "priceBRL": 1917.868832,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "MSFT": {
-      "priceNative": 439.2,
-      "priceBRL": 2487.9801599999996,
+      "priceNative": 452.15,
+      "priceBRL": 2567.39813,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "GOOGL": {
-      "priceNative": 279.92,
-      "priceBRL": 1585.690816,
+      "priceNative": 282.49,
+      "priceBRL": 1604.034718,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "AMZN": {
-      "priceNative": 259.43,
-      "priceBRL": 1469.619064,
+      "priceNative": 264.38,
+      "priceBRL": 1501.202516,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "NVDA": {
-      "priceNative": 137.77,
-      "priceBRL": 780.439496,
+      "priceNative": 141.22,
+      "priceBRL": 801.875404,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "META": {
-      "priceNative": 703.8,
-      "priceBRL": 3986.8862399999994,
+      "priceNative": 712.46,
+      "priceBRL": 4045.4903720000007,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "JPM": {
-      "priceNative": 300.9,
-      "priceBRL": 1704.5383199999997,
+      "priceNative": 304.23,
+      "priceBRL": 1727.4787860000001,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "XOM": {
-      "priceNative": 150.13,
-      "priceBRL": 850.456424,
+      "priceNative": 154.31,
+      "priceBRL": 876.2030420000001,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "BRK-B": {
-      "priceNative": 566.62,
-      "priceBRL": 3209.788976,
+      "priceNative": 576.17,
+      "priceBRL": 3271.608494,
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "BOVA11": {
-      "priceNative": 162.69,
-      "priceBRL": 162.69,
+      "priceNative": 162.3,
+      "priceBRL": 162.3,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "BOVV11": {
-      "priceNative": 170.42,
-      "priceBRL": 170.42,
+      "priceNative": 170.64,
+      "priceBRL": 170.64,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "PIBB11": {
-      "priceNative": 295.65,
-      "priceBRL": 295.65,
+      "priceNative": 295.0,
+      "priceBRL": 295.0,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "SMAL11": {
-      "priceNative": 99.41,
-      "priceBRL": 99.41,
+      "priceNative": 99.02,
+      "priceBRL": 99.02,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "DIVO11": {
-      "priceNative": 119.01,
-      "priceBRL": 119.01,
+      "priceNative": 118.5,
+      "priceBRL": 118.5,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "IVVB11": {
-      "priceNative": 460.0,
-      "priceBRL": 460.0,
+      "priceNative": 468.7,
+      "priceBRL": 468.7,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "SPXI11": {
-      "priceNative": 56.03,
-      "priceBRL": 56.03,
+      "priceNative": 57.13,
+      "priceBRL": 57.13,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "NASD11": {
-      "priceNative": 21.63,
-      "priceBRL": 21.63,
+      "priceNative": 21.98,
+      "priceBRL": 21.98,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "WRLD11": {
-      "priceNative": 151.62,
-      "priceBRL": 151.62,
+      "priceNative": 152.95,
+      "priceBRL": 152.95,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "ACWI11": {
-      "priceNative": 17.69,
-      "priceBRL": 17.69,
+      "priceNative": 17.9,
+      "priceBRL": 17.9,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "XINA11": {
-      "priceNative": 6.87,
-      "priceBRL": 6.87,
+      "priceNative": 6.9,
+      "priceBRL": 6.9,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "HASH11": {
-      "priceNative": 34.63,
-      "priceBRL": 34.63,
+      "priceNative": 34.0,
+      "priceBRL": 34.0,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "QETH11": {
-      "priceNative": 5.99,
-      "priceBRL": 5.99,
+      "priceNative": 6.03,
+      "priceBRL": 6.03,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "GOLD11": {
-      "priceNative": 21.72,
-      "priceBRL": 21.72,
+      "priceNative": 21.42,
+      "priceBRL": 21.42,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "ECOO11": {
-      "priceNative": 137.23,
-      "priceBRL": 137.23,
+      "priceNative": 137.13,
+      "priceBRL": 137.13,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "MATB11": {
-      "priceNative": 55.64,
-      "priceBRL": 55.64,
+      "priceNative": 55.87,
+      "priceBRL": 55.87,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "FIND11": {
-      "priceNative": 159.43,
-      "priceBRL": 159.43,
+      "priceNative": 159.89,
+      "priceBRL": 159.89,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "IMAB11": {
-      "priceNative": 123.02,
-      "priceBRL": 123.02,
+      "priceNative": 123.03,
+      "priceBRL": 123.03,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "B5P211": {
-      "priceNative": 116.84,
-      "priceBRL": 116.84,
+      "priceNative": 117.02,
+      "priceBRL": 117.02,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "IRFM11": {
-      "priceNative": 108.74,
-      "priceBRL": 108.74,
+      "priceNative": 109.03,
+      "priceBRL": 109.03,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     },
     "LFTB11": {
-      "priceNative": 130.63,
-      "priceBRL": 130.63,
+      "priceNative": 130.75,
+      "priceBRL": 130.75,
       "currency": "BRL",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "Yahoo Finance"
     }
   }

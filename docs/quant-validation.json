@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-17T23:42:05.649777-03:00",
-  "status": "ok",
+  "updatedAt": "2026-12-18T23:31:26.892236-03:00",
+  "status": "review",
   "representativeTicker": "BOVA11",
   "checks": {
     "schemaVersion2": true,
     "fiveYearWindow": true,
     "minimumHistory": true,
-    "benchmarks": true,
+    "benchmarks": false,
     "finiteVolatility": true,
     "finiteSharpe": true,
     "finiteBeta": true
   },
   "metrics": {
     "observations": 1246,
-    "volatility": 0.1947940382599099,
-    "sharpe": -0.053339009113877775,
-    "sortino": -0.07344833948100339,
-    "beta": 1.0246485240244183
+    "volatility": 0.1945729590625328,
+    "sharpe": 0.5912516766709908,
+    "sortino": 0.8373364102866345,
+    "beta": 1.0247070626559598
   },
   "coverage": {
-    "assets": 112,
-    "benchmarks": 4
+    "assets": 61,
+    "benchmarks": 3
   }
 }
