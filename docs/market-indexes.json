@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:29:57.101372-03:00",
+  "updatedAt": "2026-12-22T01:05:05.299075-03:00",
   "source": "Banco Central do Brasil",
   "indexes": {
     "CDI": {
@@ -644,7 +644,7 @@
     },
     "FED_FUNDS": {
       "annualPct": 4.14,
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "series": "DFF",
       "source": "Federal Reserve Bank of St. Louis"
     },
