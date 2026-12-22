@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:21:37.873170-03:00",
+  "updatedAt": "2026-12-22T06:23:48.425527-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -862,6 +862,17 @@
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "VOO",
+      "className": "ETFs Internacionais",
+      "type": "Dividendos",
+      "exDate": "2026-12-21",
+      "paymentDate": "2026-12-21",
+      "amount": 2.044,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "PETR4",
