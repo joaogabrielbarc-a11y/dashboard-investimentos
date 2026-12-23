@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:23:48.425527-03:00",
+  "updatedAt": "2026-12-23T06:00:02.236446-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -727,6 +727,17 @@
       "exDate": "2026-04-29",
       "paymentDate": "2026-12-31",
       "amount": 0.086507,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "WIZC3",
+      "className": "Ações",
+      "type": "JSCP",
+      "exDate": "2026-12-22",
+      "paymentDate": "2026-12-30",
+      "amount": 1.05492189,
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
