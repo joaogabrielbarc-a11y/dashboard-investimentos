@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:00:02.236446-03:00",
+  "updatedAt": "2026-12-24T06:10:17.822751-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -840,6 +840,17 @@
       "currency": "USD",
       "source": "Nasdaq",
       "paymentDateEstimated": false
+    },
+    {
+      "ticker": "VTV",
+      "className": "ETFs Internacionais",
+      "type": "Dividendos",
+      "exDate": "2026-12-22",
+      "paymentDate": "2026-12-22",
+      "amount": 1.093,
+      "currency": "USD",
+      "source": "Yahoo Finance (data ex como referência)",
+      "paymentDateEstimated": true
     },
     {
       "ticker": "META",
