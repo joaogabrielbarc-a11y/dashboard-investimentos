@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:19:47.015262-03:00",
+  "updatedAt": "2026-12-26T00:18:55.698968-03:00",
   "status": "ok",
   "representativeTicker": "BOVA11",
   "checks": {
@@ -19,7 +19,7 @@
     "beta": 1.0248832942283166
   },
   "coverage": {
-    "assets": 62,
+    "assets": 112,
     "benchmarks": 4
   }
 }
