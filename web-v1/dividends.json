@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:43:50.085229-03:00",
+  "updatedAt": "2026-12-31T06:44:43.515231-03:00",
   "sources": [
     "Investidor10",
     "Nasdaq",
@@ -606,6 +606,28 @@
       "exDate": "2026-11-16",
       "paymentDate": "2027-01-27",
       "amount": 1.05610816,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "TRXF11",
+      "className": "Fundos Imobiliários",
+      "type": "Dividendos",
+      "exDate": "2026-12-30",
+      "paymentDate": "2027-01-15",
+      "amount": 0.6,
+      "currency": "BRL",
+      "source": "Investidor10",
+      "paymentDateEstimated": false
+    },
+    {
+      "ticker": "GARE11",
+      "className": "Fundos Imobiliários",
+      "type": "Dividendos",
+      "exDate": "2026-12-30",
+      "paymentDate": "2027-01-08",
+      "amount": 0.08,
       "currency": "BRL",
       "source": "Investidor10",
       "paymentDateEstimated": false
